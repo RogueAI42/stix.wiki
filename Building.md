@@ -6,7 +6,7 @@ This can be obtained from http://winehq.org. Most distros also have a package fo
 
 ### TASM32
 
-This is Borland's assembler. It is now officially distributed bundled with other software by Embarcadero. I found a working copy in this package: http://altd.embarcadero.com/download/radstudio/10.1/radstudio10_1_upd2_esd.exe, which is an Inno Setup installer. You can extract it using innounp, and TASM32 will be found at app/bin/tasm32.exe, ready to be launched using Wine. Alternatively, you can probably just run the installer with Wine, but I haven't tried.
+This is Borland's assembler. It is now officially distributed bundled with other software by Embarcadero. I found a working copy in this package: http://altd.embarcadero.com/download/radstudio/10.1/radstudio10_1_upd2_esd.exe, which is an Inno Setup installer. You can extract it using innoextract, and TASM32 will be found at app/bin/tasm32.exe, ready to be launched using Wine. Alternatively, you can probably just run the installer with Wine, but I haven't tried.
 
 ### Virtual Pascal
 
